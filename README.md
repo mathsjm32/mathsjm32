@@ -1,5 +1,5 @@
 # 서정민 (Jeongmin Seo)
-<img width="1222" height="687" alt="image" src="https://github.com/user-attachments/assets/846f4e38-ad4e-4033-8c5a-0d8c28a4e8f8" />
+<img width="1222" height="686" alt="DA 포폴 프로필 이미지" src="https://github.com/user-attachments/assets/b22b7b2c-91c4-476f-83bc-9376b3cb4f86" />
 
 
 
