@@ -5,7 +5,8 @@
 수학을 전공하며 경영학·데이터과학 융합전공을 직접 설계해 복수전공했습니다.<br>
 문제를 KPI로 정의하고, 데이터를 쪼개고 검증해 바로 실행할 수 있는 결론으로 만듭니다.
 
-<a href="https://github.com/mathsjm32/Resume"><img src="./assets/profile.png" width="860" alt="서정민 데이터분석 포트폴리오 프로필"></a>
+<img width="3840" height="2160" alt="데이터분석가 포트폴리오(마스터) - slide 3" src="https://github.com/user-attachments/assets/ddee5395-d56e-4e74-bfff-149bdde6b309" />
+
 
 | **2 → 20건** | **1.97배** | **전국 2위** | **4개 항목** |
 |:---:|:---:|:---:|:---:|
